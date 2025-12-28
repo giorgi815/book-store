@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  text-decoration: none !important;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff, #fdfbfb);
+  color: #222;
+}
+
+.page-header {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 15px;
+}
+
+.authors-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.author-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.author-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+.author-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.author-card h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.author-card span {
+  font-size: 13px;
+  color: #777;
+}
+
+
+.card {
+  width: 18rem;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px;
+  text-align: center;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.card-text {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 14px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2c73dd, #0d6efd);
+  border: none;
+  border-radius: 30px;
+  padding: 8px 18px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #2c73dd, #0d6efd);
+  transform: scale(1.05);
+}
+
+
+.navbar {
+  backdrop-filter: blur(6px);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #0d6efd;
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+
+.hero {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66")
+      center / cover no-repeat;
+  color: #fff;
+  padding: 120px 20px;
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #ddd;
+  max-width: 600px;
+  margin: 20px auto 30px;
+}
+
+.hero-buttons .btn {
+  min-width: 160px;
+}
+
+
+.register-login {
+  display: flex;
+  gap: 12px;
+}
+
+.register-login a {
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.register-login a:first-child {
+  background-color: #1068db;
+  color: #ffffff;
+}
+
+.register-login a:first-child:hover {
+  background-color: #1068db;
+}
+
+.register-login a:last-child {
+  background-color: transparent;
+  color: #1068db;
+  border-color: #1068db;
+}
+
+.register-login a:last-child:hover {
+  background-color: #1068db;
+  color: #ffffff;
+}
+
+
+/* ===== FOOTER ===== */
+
+.footer {
+  font-size: 0.9rem;
+  margin-top: 80px;
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+}
+
+.footer p,
+.footer-link {
+  font-size: 0.85rem;
+}
+
+.footer-link {
+  color: #adb5bd;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}

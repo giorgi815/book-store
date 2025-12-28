@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Authors</title>
+  <link rel="stylesheet" href="authors.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="/index.html">
+        📚 <span class="ms-2">BookStore</span>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+
+        <!-- Left Links -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="/index.html">Home</a>
+          </li>
+
+          <!-- Categories Dropdown -->
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+            >
+              Categories
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Fiction</a></li>
+              <li><a class="dropdown-item" href="#">Non-Fiction</a></li>
+              <li><a class="dropdown-item" href="#">Technology</a></li>
+              <li><a class="dropdown-item" href="#">Science</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="/authors/authors.html">Authors</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="/about/about.html">About</a>
+          </li>
+        </ul>
+
+        <!-- Search -->
+        <form class="d-flex me-3" role="search">
+          <input
+            class="form-control"
+            type="search"
+            placeholder="Search books..."
+          >
+        </form>
+
+        <!-- CTA -->
+        <a href="#" class="btn btn-primary">
+          Explore Books
+        </a>
+
+      </div>
+    </div>
+    <div class="register-login">
+      <a href="/register/register.html">Register</a>
+      <a href="/login/login.html">Log In</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container text-center">
+      <h1 class="hero-title">Discover Your Next Favorite Book</h1>
+      <p class="hero-subtitle">
+        Browse thousands of books from our online library
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#books" class="btn btn-primary btn-lg me-2">
+          Browse Books
+        </a>
+        <a href="#" class="btn btn-outline-light btn-lg">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </section>
+
+</header>
+
+
+  <header class="page-header">
+    <h1>Authors</h1>
+    <p>Discover writers from around the world</p>
+  </header>
+
+  <main class="authors-container"></main>
+
+
+    <footer class="footer bg-dark text-light mt-5 pt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand / About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase">BookStore</h5>
+        <p>
+          Discover, explore, and enjoy books from every genre.
+          Your favorite reading destination.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Home</a></li>
+          <li><a href="#" class="footer-link">Books</a></li>
+          <li><a href="#" class="footer-link">Authors</a></li>
+          <li><a href="#" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase">Contact</h5>
+        <p>Email: support@bookstore.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Location: Online Library</p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <!-- Bottom -->
+    <div class="text-center pb-3">
+      © 2025 BookStore. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+  <script src="authors.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
